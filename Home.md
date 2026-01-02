@@ -6,3 +6,5 @@ Welcome to the spbstu-room-booking wiki!
 # 📚 Документация
 ## ⚡️ C++ сервисы
 [[Availability_engine_service]]
+## Java services
+[[Booking_API]]
