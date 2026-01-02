@@ -8,3 +8,8 @@ Welcome to the spbstu-room-booking wiki!
 [[Availability_engine_service]]
 ## Java services
 [[Booking_API]]
+
+## Architect diagram
+[[Sequence_diagram]]
+
+[[UML_diagram]]
